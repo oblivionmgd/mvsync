@@ -42,6 +42,15 @@ Python・yt-dlp・ffmpeg・Deno などは、TD の **Install** ボタンが自�
 
 新しいバージョンの tox に入れ替えたときは、Install status に「更新があります」と出るので、もう一度 **Install / Repair** を押してください。
 
+### YouTube から取り込めなくなったら（Update tools）
+
+YouTube は仕様をよく変えるので、ある日突然ダウンロードや検索が失敗するようになることがあります（Library ページで取り込みが進まない、`logs/` に `yt-dlp` のエラーや `403` が出る、など）。たいていは yt-dlp を最新にすれば直ります。
+
+1. **Worker** ページの **Update tools (yt-dlp / ShazamIO)** を押します。worker はいったん止まり、yt-dlp と ShazamIO が最新版になります（経過は `<Library folder>/logs/update_tools.log`）。
+2. Status ページの **Last log** に「Update tools finished (exit 0)」と出たら、**Start** を押して worker を動かし直します。
+
+それでも直らないときは、yt-dlp 側の対応がまだ出ていない可能性があります。数日おいてからもう一度 **Update tools** を押してください。
+
 ### Config ページの場所の設定（通常は空欄のまま）
 
 - **Library folder** … MV・設定・ログ・worker の保存先（既定 `~/MVSync`）
